@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: ohango-go-backend
+    runtime: python
+    buildCommand: pip install -r requirements.txt --trusted-host pypi.org --trusted-host files.pythonhosted.org
+    startCommand: python app.py
+    envVars:
+      - key: SECRET_KEY
+        value: ohango_secret_2024
+      - key: JWT_SECRET_KEY
+        value: ohango_jwt_2024
